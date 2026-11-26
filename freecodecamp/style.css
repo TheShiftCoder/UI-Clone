@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+::selection {
+  background:#445a9850;
+}
+
+
+/* Header */
+header {
+  background-color: #0a0a23;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+header form {
+  display: flex;
+  align-items: center;
+  background-color: #3b3b4f;
+  padding: 5px;
+  max-width: 500px;
+  flex: 1;
+  min-width: 200px;
+}
+
+header form input {
+  border: none;
+  background: transparent;
+  color: #ccc;
+  margin-left: 8px;
+  font-size: 18px;
+  outline: none;
+  width: 100%;
+}
+
+header form input::placeholder {
+  color: #ccc;
+}
+
+/* Logo */
+header img {
+  height: 24px;
+  filter: invert(1);
+}
+
+/* Navigation buttons */
+header nav {
+  display: flex;
+  gap: 10px;
+}
+
+header nav button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  cursor: pointer;
+  padding: 5px 12px;
+  font-size: 0.9rem;
+}
+
+header nav button:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Sign-in button */
+.sign-in {
+  background: linear-gradient(#fecc4c, #ffac33);
+  border: 3px solid #feac32;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+  padding: 5px 12px;
+}
+
+.sign-in:hover {
+  background: #fecc4c;
+}
+
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(
+      -10deg,
+      #07285e 35%,
+      rgba(237, 202, 216, 0) 75%,
+      #7f1e34
+    ),
+    radial-gradient(circle, #700030 0, #003f88 100%);
+  padding: 80px 20px;
+}
+
+.main-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 3rem;
+  margin: 20px 0;
+}
+
+.hero span {
+  font-size: 1.3rem;
+  margin-top: 30px;
+}
+
+.logo-row {
+  margin-top: 20px;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-row i {
+  margin: 0 15px;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 15px 30px;
+  background: linear-gradient(#fecc4c, #ffac33);
+  color: black;
+  border: 3px solid #feac32;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.cta-button:hover {
+  background: #fecc4c;
+}
+
+/* Hero Image */
+.hero img {
+  height: 400px;
+  margin-top: 50px;
+  width: auto;
+}
+
+.local {
+  font-size: 1rem;
+  margin: 10px 0;
+  color: #bbb;
+}
+
+/* Why Learn Section */
+.why-learn {
+  background-color: #3b3b4f;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.why-learn h2 {
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+}
+
+.feature-box {
+  width: 220px;
+  text-align: center;
+}
+
+.feature-box i {
+  font-size: 36px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.feature-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #f0f0f0;
+}
+
+.feature-box p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Testimonial Section */
+.testimonial {
+  background-color: #2c2d3f;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.testimonial h2 {
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.testimonial-box {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #1a1a2e;
+  border-radius: 5px;
+  overflow: hidden;
+  align-items: center;
+}
+
+.alumni-img {
+  flex: 1 1 100px;
+}
+
+.alumni-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.alumni-text {
+  flex: 2 1 400px;
+  padding: 30px;
+  text-align: left;
+}
+
+.alumni-text h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.alumni-text p {
+  font-size: 16px;
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+.alumni-text .quote {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* Recommended Curriculum Section */
+.recommended {
+  background-color: #2c2d3f;
+  padding: 60px 20px;
+  color: white;
+}
+
+.curriculum-section {
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.curriculum-section h2 {
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.curriculum-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #383850;
+  padding: 15px 25px;
+  margin: 10px 0;
+  border: 2px solid white;
+  cursor: pointer;
+}
+
+.curriculum-card:hover {
+  background-color: #fff;
+  color: #383850;
+}
+
+.curriculum-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+}
+
+.curriculum-info i {
+  font-size: 20px;
+}
+
+/* FAQ Section */
+
+/* Recommended Curriculum Section */
+.faq {
+  background-color: #2c2d3f;
+  padding: 60px 20px;
+  color: white;
+}
+
+.question-section {
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.faq h2 {
+  font-weight: 700;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.faq h4 {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.faq p {
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial-box {
+    flex-direction: column;
+  }
+
+  .search-box input {
+    width: 150px;
+  }
+
+  .hero img {
+    height: 250px;
+  }
+}
